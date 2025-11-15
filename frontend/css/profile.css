@@ -1,0 +1,54 @@
+
+.profile-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+        
+.tab-btn {
+    padding: 10px 20px;
+    border: 2px solid #4299E1;
+    background: white;
+    color: #4299E1;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+        
+.tab-btn.active {
+    background: #4299E1;
+    color: white;
+}
+        
+.tab-content {
+    display: none;
+}
+        
+.tab-content.active {
+    display: block;
+}
+        
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+        
+.delete-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(229, 62, 62, 0.9);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    font-size: 14px;
+}
+        
+.block {
+    position: relative;
+}

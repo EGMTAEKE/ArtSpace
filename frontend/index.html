@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/Sprite-0002.png" type="image/png">
+    <title>ArtSpace - Главная</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+   <header class="header">
+    <div class="header-container">
+        <button class="burger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="logo"><img src="img/Sprite-0001.png" alt="">ArtSpace</div>
+        <nav class="menu">
+            <ul class="menu-list">
+                <li class="active"><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="create.html">Загрузить</a></li>
+                <li><a href="profile.html">Профиль</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <section class="hero-section">
+        <h1 class="hero-title">Главная страница</h1>
+        <p class="hero-subtitle">Добро пожаловать на наш сайт</p>
+    </section>
+
+    <div class="container artimg">
+        <h3>Галерея</h3>
+        <button class="filter active" data-category="all">Все</button>
+        <button class="filter" data-category="painting">Живопись</button>
+        <button class="filter" data-category="photo">Фотографии</button>
+        <button class="filter" data-category="digital">Цифровое искусство</button>
+        <button class="filter" data-category="graphic">Графика</button>
+        
+        <div class="arting">
+       
+            <div class="loading">
+                <p>Загрузка галереи...</p>
+            </div>
+        </div>
+    </div>
+<script src="js/auth.js"></script>
+<script src="js/api.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtSpace - Добро пожаловать</title>
+    <link rel="icon" href="img/Sprite-0002.png" type="image/png">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+    
+    <header>
+        <div class="header-container">
+            <div class="logo"><img src="img/Sprite-0001.png" alt="">ArtSpace</div>
+            <nav>
+                <ul>
+                    <li><a href="#about">О платформе</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#auth" class="auth-link">Войти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="landing-hero">
+        <div class="hero-content">
+            <h2>Ваше искусство заслуживает внимания</h2>
+            <p>Платформа для художников, фотографов и творческих людей</p>
+            <a href="#auth" class="cta-button">Начать сейчас</a>
+        </div>
+    </section>
+
+    
+    <section class="features-section" id="about">
+        <div class="features-container">
+           
+            <div class="feature-card">
+                <div class="card-image">
+                    <img src="img/mathieu-bigard-eC9xhOsttJ8-unsplash.jpg" alt="Сообщество художников">
+                </div>
+                <div class="card-content">
+                    <h3>Сообщество</h3>
+                    <p>Присоединяйтесь к тысячам талантливых художников со всего мира</p>
+                </div>
+            </div>
+
+            
+            <div class="feature-card">
+                <div class="card-image">
+                    <img src="img/look-again-digital-kSXNTSj69VQ-unsplash.jpg" alt="Показ работ">
+                </div>
+                <div class="card-content">
+                    <h3>Вдохновение</h3>
+                    <p>Откройте новые горизонты для своего творчества</p>
+                </div>
+            </div>
+
+            
+            <div class="feature-card">
+                <div class="card-image">
+                    <img src="img/tobias-reich-xnXlsdPs1aI-unsplash.jpg" alt="Профессиональный рост">
+                </div>
+                <div class="card-content">
+                    <h3>Признание</h3>
+                    <p>Получайте обратную связь и находите ценителей вашего творчества</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="auth-section" id="auth">
+        <div class="auth-container">
+            <div class="auth-form">
+                <h4>Присоединяйтесь к ArtSpace</h4>
+                
+                <div class="error-message" id="errorMessage" style="display: none;"></div>
+                <div class="success-message" id="successMessage" style="display: none;"></div>
+                
+                <form class="register-form" id="registerForm">
+                    <h3>Создать аккаунт</h3>
+                    <div class="form-group">
+                        <input type="text" id="registerUsername" placeholder="Имя пользователя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="registerEmail" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="registerPassword" placeholder="Пароль" required>
+                    </div>
+                    <button type="submit" class="auth-btn">Зарегистрироваться</button>
+                </form>
+
+                
+                <div class="auth-divider">
+                    <span>или</span>
+                </div>
+
+                <form class="login-form" id="loginForm">
+                    <h3>Уже есть аккаунт?</h3>
+                    <div class="form-group">
+                        <input type="text" id="loginUsername" placeholder="Имя пользователя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="loginPassword" placeholder="Пароль" required>
+                    </div>
+                    <button type="submit" class="auth-btn">Войти</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подключаем скрипты -->
+    <script src="js/auth.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/landing.js"></script>
+</body>
+</html>

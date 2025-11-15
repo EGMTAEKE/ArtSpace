@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/Sprite-0002.png" type="image/png">
+    <title>ArtSpace - Профиль</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+   <header class="header">
+    <div class="header-container">
+        <button class="burger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="logo"><img src="img/Sprite-0001.png" alt="">ArtSpace</div>
+        <nav class="menu">
+            <ul class="menu-list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="create.html">Загрузить</a></li>
+                <li class="active"><a href="profile.html">Профиль</a></li>
+                <li><a href="#" id="logoutBtn">Выйти</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <section class="hero-profile">
+        <h2 class="hero-title">Добро пожаловать, <span id="userWelcome"></span>!</h2>
+        
+        <div class="profile-tabs">
+            <button class="tab-btn active" data-tab="my-works">Мои работы</button>
+            <button class="tab-btn" data-tab="liked-works">Понравившиеся</button>
+        </div>
+    </section>
+
+<div class="full-height-container">
+   
+    <div class="tab-content active" id="my-works">
+        <div class="content" id="my-works-container">
+            <div class="empty-state">
+                <p>Загрузка ваших работ...</p>
+            </div>
+        </div>
+    </div>
+
+   
+    <div class="tab-content" id="liked-works">
+        <div class="content" id="liked-works-container">
+            <div class="empty-state">
+                <p>Загрузка понравившихся работ...</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src = "js/exit.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/api.js"></script>
+<script src="js/profile.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

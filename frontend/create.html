@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/Sprite-0002.png" type="image/png">
+    <title>ArtSpace - Загрузить работу</title>
+    <link rel="stylesheet" href="css/main.css">
+    
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+    <header class="header">
+    <div class="header-container">
+        <button class="burger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="logo"><img src="img/Sprite-0001.png" alt="">ArtSpace</div>
+        <nav class="menu">
+            <ul class="menu-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li class="active"><a href="create.html">Загрузить</a></li>
+                    <li><a href="profile.html">Профиль</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="upload-hero">
+        <div class="container">
+            <h2>Поделитесь своим искусством</h2>
+            <p>Загрузите вашу работу и вдохновляйте других</p>
+        </div>
+    </section>
+
+    <div class="upload-container">
+        <div class="upload-form">
+            <form id="uploadForm">
+                <div class="form-group">
+                    <label for="artworkTitle">Название работы *</label>
+                    <input type="text" id="artworkTitle" name="title" required placeholder="Введите название работы">
+                </div>
+
+                <div class="form-group">
+                    <label for="artworkAuthor">Автор *</label>
+                    <input type="text" id="artworkAuthor" name="author" required placeholder="Ваше имя или псевдоним">
+                </div>
+
+                <div class="form-group">
+                    <label for="artworkCategory">Категория *</label>
+                    <select id="artworkCategory" name="category" required>
+                        <option value="">Выберите категорию</option>
+                        <option value="painting">Живопись</option>
+                        <option value="photo">Фотография</option>
+                        <option value="digital">Цифровое искусство</option>
+                        <option value="graphic">Графика</option>
+                        <option value="sculpture">Скульптура</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="artworkDescription">Описание</label>
+                    <textarea id="artworkDescription" name="description" placeholder="Расскажите о вашей работе, технике исполнения, вдохновении..." rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="artworkImage">Изображение работы *</label>
+                    <div class="file-upload">
+                        <input type="file" id="artworkImage" name="image" accept="image/*" required>
+                        <label for="artworkImage" class="file-label">
+                            <span class="upload-icon"></span>
+                            <span class="upload-text">Выберите файл</span>
+                        </label>
+                        <div class="file-preview" id="filePreview">
+                            <span>Файл не выбран</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="submit-btn">Опубликовать</button>
+                    <button type="reset" class="cancel-btn">Отмена</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="upload-guidelines">
+            <h3>Рекомендации по загрузке:</h3>
+            <ul>
+                <li> Форматы: JPG, PNG, GIF</li>
+                <li> Максимальный размер: 10MB</li>
+                <li> Разрешение: не менее 1000px по ширине</li>
+                <li> Соответствующее содержание</li>
+                <li> Авторские права: только ваши работы</li>
+            </ul>
+        </div>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src = "js/api.js"></script>
+    <script src ="js/upload.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
